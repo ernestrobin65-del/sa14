@@ -1,0 +1,119 @@
+/* Version 2 : barre latérale à gauche */
+
+body {
+  font-family: Verdana, sans-serif;
+  margin: 0;
+  background-color: #fafafa;
+  color: #333;
+}
+
+.conteneur {
+  display: flex;
+}
+
+aside {
+  width: 260px;
+  min-height: 100vh;
+  background-color: #0f4c45;
+  color: white;
+  padding: 25px;
+  text-align: center;
+}
+
+aside a {
+  color: #ffd166;
+}
+
+aside h3 {
+  margin-top: 25px;
+  border-bottom: 1px solid #ffd166;
+  padding-bottom: 5px;
+}
+
+.photo {
+  width: 140px;
+  height: 140px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.sous-titre {
+  font-style: italic;
+}
+
+main {
+  flex: 1;
+  padding: 25px 40px;
+}
+
+h2 {
+  color: #0f4c45;
+}
+
+h2::before {
+  content: "▸ ";
+  color: #e07a5f;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: left;
+}
+
+th {
+  background-color: #0f4c45;
+  color: white;
+}
+
+.cartes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.carte {
+  background-color: white;
+  border-left: 5px solid #e07a5f;
+  padding: 10px 15px;
+  width: 180px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+iframe {
+  max-width: 100%;
+}
+
+.bouton {
+  display: inline-block;
+  margin-top: 20px;
+  background-color: #ffd166;
+  color: #0f4c45;
+  padding: 10px 15px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background-color: #0f4c45;
+  color: white;
+}
+
+/* Sur téléphone : la barre passe au-dessus */
+@media (max-width: 700px) {
+  .conteneur {
+    flex-direction: column;
+  }
+  aside {
+    width: auto;
+    min-height: auto;
+  }
+}
